@@ -175,6 +175,7 @@ h4 {
 /* prevents overflow on smaller screens */
 img { max-width: 100%; }
 pre { overflow-x: auto; }
+p { overflow-wrap: anywhere; }
 
 
 a:hover, a:focus {
