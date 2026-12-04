@@ -3,7 +3,7 @@
 //
 // The playlist lives in music/playlist.js. Add or remove songs there.
 
-const songs = Array.isArray(window.MUSIC_PLAYLIST) ? window.MUSIC_PLAYLIST : [];
+const songs = Array.isArray(window.music_playlist) ? window.music_playlist : [];
 
 let currentSong = 0;
 

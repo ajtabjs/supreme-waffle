@@ -1,6 +1,6 @@
 // Songs from ~/Music
 // Simple Website Music Player by 3kh0 - credits to 3kh0
-window.MUSIC_PLAYLIST = [
+window.music_playlist = [
   {
     "title": "AcesToAces - memory lane",
     "src": "acestoaces-memory-lane.mp3",
