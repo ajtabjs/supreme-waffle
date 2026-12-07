@@ -1,22 +1,16 @@
 // Simple Website Music Player by 3kh0 - credits to 3kh0
 // https://github.com/3kh0/simple-music-player
 //
-// The playlist lives in music/playlist.js. Add or remove songs there.
+// Track list lives in music/playlist.js and must load first.
+// Each entry: { title, src, cover }.
 
 const songs = Array.isArray(window.music_playlist) ? window.music_playlist : [];
 
 let currentSong = 0;
 
+// local files resolve under ./music/, absolute URLs are used as-is
 function songSrc(song) {
   return /^https?:\/\//i.test(song.src) ? song.src : `./music/${song.src}`;
-}
-
-// music player
-if (songs.length > 0) {
-  initMusic();
-} else {
-  const box = document.getElementById("music-box");
-  if (box) box.style.display = "none";
 }
 
 function initMusic() {
@@ -76,4 +70,12 @@ function initMusic() {
   skip.addEventListener("click", musicSkip);
   audio.volume = 0.5;
   audio.addEventListener("ended", musicEnd);
+}
+
+// music player
+if (songs.length > 0) {
+  initMusic();
+} else {
+  const box = document.getElementById("music-box");
+  if (box) box.style.display = "none";
 }
