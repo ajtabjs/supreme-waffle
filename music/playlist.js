@@ -30,5 +30,10 @@ window.music_playlist = [
     "title": "Peggy Gou - (It Goes Like) Nanana",
     "src": "it-goes-like-nanana.mp3",
     "cover": "./img/it-goes-like-nanana.jpg"
+  },
+  {
+    "title": "Sematary & Ghost Mountain - WORLD'S A FUCK",
+    "src": "worlds-a-fuck.mp3",
+    "cover": "./img/worlds-a-fuck.webp"
   }
 ];
