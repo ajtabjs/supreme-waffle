@@ -7,6 +7,10 @@ const songs = Array.isArray(window.music_playlist) ? window.music_playlist : [];
 
 let currentSong = 0;
 
+function songSrc(song) {
+  return /^https?:\/\//i.test(song.src) ? song.src : `./music/${song.src}`;
+}
+
 // music player
 if (songs.length > 0) {
   initMusic();
@@ -52,7 +56,7 @@ function initMusic() {
 
   function musicSkip() {
     currentSong = (currentSong + 1) % songs.length;
-    audio.src = `./music/${songs[currentSong].src}`;
+    audio.src = songSrc(songs[currentSong]);
     audio.play();
     play.classList.add("paused");
     skip.style.display = "block";
@@ -65,7 +69,7 @@ function initMusic() {
   }
 
   // init first source
-  audio.src = `./music/${songs[currentSong].src}`;
+  audio.src = songSrc(songs[currentSong]);
   art.style.display = "none";
 
   play.addEventListener("click", music);

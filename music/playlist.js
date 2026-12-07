@@ -10,5 +10,25 @@ window.music_playlist = [
     "title": "LemKuuja - What's a Future Funk?",
     "src": "whats-a-future-funk.mp3",
     "cover": "./img/whats-a-future-funk.jpg"
+  },
+  {
+    "title": "Lil Peep (Ft. rainy bear) - nuts (slowed)",
+    "src": "nuts-slowed.mp3",
+    "cover": "./img/nuts-slowed.webp"
+  },
+  {
+    "title": "Riff Raff (Ft. Wiz Khalifa) - I Want a Ferrari",
+    "src": "i-want-a-ferrari.mp3",
+    "cover": "./img/i-want-a-ferrari.jpg"
+  },
+  {
+    "title": "osokiro - I Can Only Run For So Long",
+    "src": "i-can-only-run-for-so-long.mp3",
+    "cover": "./img/i-can-only-run-for-so-long.jpg"
+  },
+  {
+    "title": "Peggy Gou - (It Goes Like) Nanana",
+    "src": "it-goes-like-nanana.mp3",
+    "cover": "./img/it-goes-like-nanana.jpg"
   }
 ];
