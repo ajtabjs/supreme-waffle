@@ -35,5 +35,10 @@ window.music_playlist = [
     "title": "Sematary & Ghost Mountain - WORLD'S A FUCK",
     "src": "worlds-a-fuck.mp3",
     "cover": "./img/worlds-a-fuck.webp"
+  },
+  {
+    "title": "Powfu (Ft. beabadoobee) - death bed (coffee for your head)",
+    "src": "death-bed.mp3",
+    "cover": "./img/death-bed.jpg"
   }
 ];
